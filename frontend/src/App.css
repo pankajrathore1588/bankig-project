@@ -1,0 +1,290 @@
+.bank-app {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.sidebar {
+  width: 245px;
+  background: #101b35;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.sidebar h2 {
+  font-size: 27px;
+  margin: 0 0 55px;
+  color: white;
+  font-weight: 700;
+}
+
+.sidebar h2 span {
+  color: #55c2a5;
+}
+
+.menu-heading {
+  color: #8c9ab5;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar nav a {
+  text-decoration: none;
+  color: #b9c4d9;
+  padding: 13px 15px;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: #263858;
+  color: white;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  color: #8c9ab5;
+  font-size: 12px;
+}
+
+.main-content {
+  flex: 1;
+  padding: 35px 45px;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.topbar h1 {
+  font-size: 28px;
+  margin: 0 0 7px;
+  color: #172033;
+  font-weight: 700;
+}
+
+.topbar p {
+  color: #7b8496;
+  font-size: 14px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #d9f4ec;
+  color: #14785f;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+
+.balance-card {
+  background: linear-gradient(120deg, #173b70, #236c83);
+  color: white;
+  padding: 30px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+  box-shadow: 0 12px 25px rgba(20, 55, 100, 0.12);
+}
+
+.balance-card p {
+  font-size: 14px;
+  color: #d0e3f4;
+}
+
+.balance-card h2 {
+  color: white;
+  font-size: 34px;
+  margin: 14px 0;
+}
+
+.balance-card small {
+  color: #c6e4ee;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 13px;
+  padding: 23px;
+  box-shadow: 0 4px 15px rgba(30, 45, 75, 0.04);
+}
+
+.stat-card p {
+  color: #7b8496;
+  font-size: 13px;
+}
+
+.stat-card h2 {
+  font-size: 23px;
+  margin: 13px 0;
+  color: #172033;
+}
+
+.stat-card span {
+  font-size: 12px;
+}
+
+.positive {
+  color: #15966d;
+}
+
+.negative {
+  color: #dc6262;
+}
+
+.transactions {
+  background: white;
+  padding: 25px;
+  border-radius: 13px;
+  box-shadow: 0 4px 15px rgba(30, 45, 75, 0.04);
+}
+
+.transactions h2 {
+  color: #172033;
+  font-size: 19px;
+  margin: 0 0 18px;
+}
+
+.transaction-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 14px;
+}
+
+.transaction-row:last-child {
+  border-bottom: none;
+}
+
+footer {
+  text-align: center;
+  color: #929bad;
+  font-size: 12px;
+  margin-top: 35px;
+}
+
+@media (max-width: 850px) {
+  .sidebar {
+    width: 190px;
+  }
+
+  .main-content {
+    padding: 25px 20px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .bank-app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: auto;
+    padding: 18px;
+  }
+
+  .sidebar h2 {
+    margin: 0 0 15px;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .sidebar nav a {
+    white-space: nowrap;
+    font-size: 12px;
+  }
+
+  .sidebar-footer,
+  .menu-heading {
+    display: none;
+  }
+
+  .topbar h1 {
+    font-size: 23px;
+  }
+
+  .balance-card h2 {
+    font-size: 27px;
+  }
+}
+
+/* Money Transfer Form */
+.transactions form {
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+.transactions form p {
+  margin: 18px 0 8px;
+  color: #465268;
+  font-weight: 500;
+}
+
+.transactions form input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce2eb;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+}
+
+.transactions form input:focus {
+  border-color: #217b91;
+  box-shadow: 0 0 0 3px rgba(33, 123, 145, 0.12);
+}
+
+.transactions form button {
+  margin-top: 20px;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #176b82;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.transactions form button:hover {
+  background: #124e68;
+}
